@@ -1,0 +1,20 @@
+{
+  "name": "webgl-percall-repro",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Per-call CPU cost of a WebGL2 call stream on NativeScript Canvas (Node-API, Windows) against @kmamal/gl",
+  "scripts": {
+    "replay:kmamal": "node replay.cjs capture --profile",
+    "replay:nsc": "node replay.cjs capture --nsc --profile"
+  },
+  "dependencies": {
+    "@kmamal/gl": "10.0.0-6",
+    "@nativescript/canvas": "3.0.28",
+    "pngjs": "^7.0.0"
+  },
+  "optionalDependencies": {
+    "electron": "39.8.10",
+    "three": "0.186.1"
+  }
+}

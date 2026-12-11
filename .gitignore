@@ -1,0 +1,8 @@
+node_modules/
+capture/calls.jsonl
+capture/blobs.bin
+capture/*.rgba
+capture/replay*.json
+capture/*.png
+capture2/
+*.cpuprofile
